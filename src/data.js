@@ -5,7 +5,7 @@ const clamp=(v,a,b)=>v<a?a:v>b?b:v,lerp=(a,b,t)=>a+(b-a)*t;
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=n=>{n=Math.floor(n);const u=['','K','M','B','T','Qa','Qi'];let i=0;let v=n;while(Math.abs(v)>=1000&&i<u.length-1){v/=1000;i++}return i?(v>=100?v.toFixed(0):v.toFixed(1))+u[i]:String(n)};
-let LANG=(()=>{try{return localStorage.getItem('gc-lang')||'fa'}catch(e){return'fa'}})();
+let LANG=(()=>{try{return localStorage.getItem('gc-lang')||'en'}catch(e){return'en'}})();
 const STR={fa:{
 title:'برج‌آوران',sub:'از قلعه دفاع کن · قهرمان‌ها را بچین · بزرگ‌تر شو',play:'ادامه‌ی دفاع',duel:'دوئل دونفره',raid:'جنگ گروهی با غول',back:'بازگشت',
 wave:'موج',gold:'سکه',gems:'الماس',castle:'قلعه',hp:'جان',mp:'مانا',boss:'غول',upgrade:'ارتقا',heroes:'قهرمان‌ها',towers:'برج‌ها',village:'دهکده',archers:'کمانداران',settings:'تنظیمات',ach:'دستاوردها',
