@@ -2,6 +2,12 @@
 
 **▶️ بازی کن / Play: https://maboox.github.io/tower-rise/**
 
+<p align="center">
+  <img src="docs/tower-1.jpg" alt="tower-1" width="420">
+  <img src="docs/tower-2.jpg" alt="tower-2" width="420">
+</p>
+
+
 بازی دفاع از قلعه‌ی دوبعدی کارتونی، الهام‌گرفته از سبک «Grow Castle» با شخصیت‌ها، طراحی و نام‌های کاملاً اختصاصی. بدون سرور، مناسب GitHub Pages، فارسی (پیش‌فرض) و انگلیسی.
 
 ## فارسی
